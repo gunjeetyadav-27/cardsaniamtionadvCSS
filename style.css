@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+}
+
+main{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  user-select: none;
+}
+
+@property --rotate{
+  syntax: "<angle>";
+  initial-value:0deg;
+   inherits:false
+
+}
+@keyframes rotation{
+  from{
+--rotate:0deg;
+
+  }
+
+  to{
+ --rotate:360deg;
+  }
+}
+.card{
+  height: 385px;
+  max-width:270px ;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-inline: 10px;
+  padding-bottom: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  border: 7px solid rgba(153, 0, 255, 0);
+  /* box-shadow: 0 0 70px rgb(153, 0, 255); */
+  /* background: linear-gradient(black) padding-box, conic-gradient(from var(--rotate) ,rgba(0, 0, 0, 0) ,rgb(153, 0, 255), rgb(153,0,255),rgba(0, 0, 0, 0))border-box; */
+  animation: 5s rotation infinite ;
+  animation-timing-function: linear;
+  transition: 0.8s all ease;
+  scale: 0.8;
+  opacity: 0;
+  
+
+}
+
+img{
+  width: 100%; 
+}
+
+
+#card1{
+   transform: rotateY(20deg) ;
+
+}
+
+#card3{
+   transform: rotateY(-20deg) ;
+ 
+}
+
+
+#card3:hover{
+    background:
+      linear-gradient(black) padding-box,
+      conic-gradient(from var(--rotate), transparent, #7fffd4, #00e6b8, transparent) border-box;
+    box-shadow: 0 0 70px #7fffd4;
+    color: #7fffd4;
+    text-shadow: 0 0 10px #7fffd4;
+    opacity: 1;
+    scale: 1;
+      transform: rotateY(0deg) ;
+
+   
+}
+
+
+
+#card2:hover{
+    background: 
+      linear-gradient(black) padding-box, 
+      conic-gradient(from var(--rotate),
+        transparent,
+        #ff0000,
+        #ff8c00,
+        transparent
+      ) border-box;
+    box-shadow: 0 0 70px #ff4500;    
+    scale: 1;
+    color: #ff4500;
+    text-shadow: 0 0 10px #ff4500;
+    opacity: 1;
+}
+
+
+#card1:hover{
+   
+    background:
+      linear-gradient(black) padding-box,
+      conic-gradient(from var(--rotate),
+        transparent,
+        rgb(153,0,255),
+        rgb(191, 100, 251),
+        transparent
+      ) border-box;
+    box-shadow: 0 0 70px rgb(153,0,255);
+    color: rgb(153,0,255);
+    text-shadow: 0 0 10px rgb(153, 0, 235);
+    opacity: 1;
+    scale: 1;
+transform: rotateY(0deg) ;
+
+}
